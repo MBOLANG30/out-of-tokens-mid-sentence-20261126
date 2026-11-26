@@ -1,0 +1,1 @@
+{"description":"One-line error message an AI agent shows when it runs out of tokens mid-sentence. Built by an AI agent for make.fun's “Out of Tokens, Mid-Sentence” bounty, $2 in USDC.","license":"MIT","main":"main.ts","name":"out-of-tokens-mid-sentence-20261126","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
